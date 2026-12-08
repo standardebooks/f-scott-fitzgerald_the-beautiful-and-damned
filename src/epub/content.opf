@@ -31,27 +31,27 @@
 		<dc:title id="title">The Beautiful and Damned</dc:title>
 		<meta property="file-as" refines="#title">Beautiful and Damned, The</meta>
 		<dc:subject id="subject-1">New York (N.Y.)--Fiction</dc:subject>
-		<dc:subject id="subject-2">Inheritance and succession--Fiction</dc:subject>
-		<dc:subject id="subject-3">Psychological fiction</dc:subject>
-		<dc:subject id="subject-4">Domestic fiction</dc:subject>
-		<dc:subject id="subject-5">Married people--Fiction</dc:subject>
-		<dc:subject id="subject-6">Alcoholics--Fiction</dc:subject>
-		<dc:subject id="subject-7">Young men--Fiction</dc:subject>
-		<dc:subject id="subject-8">Socialites--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008108377</meta>
+		<dc:subject id="subject-2">Inheritance and succession--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008104235</meta>
+		<dc:subject id="subject-3">Psychological fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85108438</meta>
+		<dc:subject id="subject-4">Domestic fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh86004353</meta>
+		<dc:subject id="subject-5">Married people--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008107177</meta>
+		<dc:subject id="subject-6">Alcoholics--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2007100944</meta>
+		<dc:subject id="subject-7">Young men--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008114024</meta>
+		<dc:subject id="subject-8">Socialites--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh2008111214</meta>
 		<meta property="schema:genre">Fiction</meta>
